@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --bg-cream: #faf7f2;
+  --bg-ivory: #ffffff;
+  --bg-sand: #f3ece2;
+  --ink-primary: #2b2623;
+  --ink-secondary: #685f59;
+  --ink-muted: #8f847c;
+  --accent-gold: #a98462;
+  --accent-gold-dark: #8c694a;
+  --accent-blush: #d9bfb2;
+  --border-stone: #e6ddd2;
+}
+
+@theme inline {
+  --color-background: var(--bg-cream);
+  --color-foreground: var(--ink-primary);
+  --color-cream: #faf7f2;
+  --color-sand: #f3ece2;
+  --color-ink: #2b2623;
+  --color-taupe: #685f59;
+  --color-muted: #8f847c;
+  --color-champagne: #a98462;
+  --color-champagne-dark: #8c694a;
+  --color-blush: #d9bfb2;
+  --color-stone: #e6ddd2;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-cream);
+  color: var(--ink-primary);
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Subtle custom focus outline for accessibility */
+:focus-visible {
+  outline: 2px solid var(--accent-gold);
+  outline-offset: 2px;
+}
+
+/* Smooth selection color matching boutique palette */
+::selection {
+  background-color: #e9d9cb;
+  color: #2b2623;
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F1E8"/>
+      <stop offset="100%" stop-color="#EDE2D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="400" r="240" fill="#FBF8F3" opacity="0.75"/>
+  <rect x="44" y="44" width="712" height="912" rx="18" fill="none" stroke="#D8C9B8" stroke-width="1.5"/>
+  <g transform="translate(400,400)" fill="none" stroke="#AE9073" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-36-110 C-36-140 36-140 36-110 L76-66 L48-44 L36-62 L36-8 L-36-8 L-36-62 L-48-44 L-76-66 Z"/>
+    <path d="M-36-8 L-108 158 Q0 184 108 158 L36-8"/>
+    <path d="M-36 32 Q0 46 36 32"/>
+  </g>
+  <text x="400" y="685" text-anchor="middle" font-family="Georgia, serif" font-size="30" letter-spacing="4" fill="#463C35">GIRLS&apos; BOUTIQUE</text>
+  <text x="400" y="726" text-anchor="middle" font-family="sans-serif" font-size="14" letter-spacing="3.5" fill="#8C7B6E">NEWBORN TO 16–17 YEARS</text>
+  <text x="400" y="885" text-anchor="middle" font-family="sans-serif" font-size="12" letter-spacing="2" fill="#A09083">EDITORIAL PLACEHOLDER — REPLACE WITH STORE PHOTO</text>
+</svg>
